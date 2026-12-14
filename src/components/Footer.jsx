@@ -18,7 +18,7 @@ export default function Footer() {
           <a href="https://wa.me/919369251477" target="_blank" rel="noopener noreferrer" data-cursor="Chat" aria-label="WhatsApp">
             <MessageCircle />
           </a>
-          <a href="/Shubham_Chauhan_Resume.pdf" download data-cursor="Download" aria-label="Download résumé">
+          <a href="/shubham_wordpress_resume.pdf" download data-cursor="Download" aria-label="Download résumé">
             <FileDown />
           </a>
         </div>

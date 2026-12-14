@@ -51,7 +51,7 @@ export default function Contact() {
         <div className="contact-cell">
           <span className="lbl"><Download className="cell-icon" />RÉSUMÉ</span>
           <div className="val">
-            <a href="/Shubham_Chauhan_Resume.pdf" download data-cursor="Download">
+            <a href="/shubham_wordpress_resume.pdf" download data-cursor="Download">
               Download PDF ↓
             </a>
           </div>

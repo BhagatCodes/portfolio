@@ -25,15 +25,15 @@ export default function Intro() {
           </p>
           <div className="stat-row reveal reveal-stagger">
             <div className="stat">
-              <div className="num">1.1<span style={{ fontSize: 20 }}>yrs</span></div>
+              <div className="num">1.6<span style={{ fontSize: 20 }}>yrs</span></div>
               <div className="lbl">IN THE FIELD</div>
             </div>
             <div className="stat">
-              <div className="num">9</div>
+              <div className="num">15+</div>
               <div className="lbl">PROJECTS SHIPPED</div>
             </div>
             <div className="stat">
-              <div className="num">7</div>
+              <div className="num">12+</div>
               <div className="lbl">LIVE CLIENT SITES</div>
             </div>
             <div className="stat">

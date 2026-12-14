@@ -24,7 +24,7 @@ src/
   hooks/        useReveal.js — scroll-reveal animation hook
   index.css     all styling, theme tokens at the top
 public/
-  Shubham_Chauhan_Resume.pdf   — swap this file to update the résumé download
+  shubham_wordpress_resume.pdf   — swap this file to update the résumé download
 ```
 
 ## To customize
@@ -32,7 +32,7 @@ public/
 - **Colors / theme**: edit the CSS variables at the top of `src/index.css`.
 - **Projects**: edit `src/data/projects.js`.
 - **Copy**: edit the relevant component under `src/components/`.
-- **Résumé**: replace `public/Shubham_Chauhan_Resume.pdf` with an updated file
+- **Résumé**: replace `public/shubham_wordpress_resume.pdf` with an updated file
   (keep the same filename, or update the `href` in `Hero.jsx` and `Contact.jsx`).
 - **LinkedIn / GitHub links**: not included since the source résumé only had
   placeholder text for these — add them to `Navbar.jsx` and `Footer.jsx` once

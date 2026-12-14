@@ -84,7 +84,7 @@ export default function Hero() {
           <div className="hero-actions">
             <a
               className="btn btn-solid"
-              href="/Shubham_Chauhan_Resume.pdf"
+              href="/shubham_wordpress_resume.pdf"
               download
               data-cursor="Download"
             >
@@ -110,7 +110,7 @@ export default function Hero() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.3, duration: 0.8, ease: [0.16, 0.84, 0.44, 1] }}
         >
-          <img src="..\images\shubham-photo.jpg" alt="Shubham Chauhan, Software Engineer" />
+          <img src="..\images\shubham-photo2.jpg" alt="Shubham Chauhan, Software Engineer" />
           <span className="hero-photo-status" />
         </motion.div>
       </div>
